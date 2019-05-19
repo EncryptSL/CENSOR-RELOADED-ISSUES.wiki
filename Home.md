@@ -8,7 +8,7 @@ And this regex you can save into blockedwords.txt in folder with plugins.
 
 Recommended settings for Config:
 
-(`
+(`)
 CONFIGURATION:
   PREFIX: '&8[&eCENSOR-RELOADED&8] '
   METRICS:
@@ -34,5 +34,4 @@ CONFIGURATION:
     control: true
     send_warning: '&cIP: Advertisement no allowed on this server !'
     param_rgx: ^(.* + \W|\d|_|.*)?\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d\_|.*)?$
-)
 
