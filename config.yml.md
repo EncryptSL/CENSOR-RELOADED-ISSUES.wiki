@@ -1,12 +1,4 @@
-# Welcome to the CENSOR-RELOADED-ISSUES wiki!
-
-Simpletutorial for blocking bad words.
-
-Example: You can block word -> fuck
-Here is regex: ```\b(f+(\W|\d|_)*u+(\W|\d|_)*c+(\W|\d|_)*k)```
-And this regex you can save into blockedwords.txt in folder with plugins.
-
-Recommended settings for Config:
+# Recommended settings for config.yml:
 
 ```
 CensorReloaded:
