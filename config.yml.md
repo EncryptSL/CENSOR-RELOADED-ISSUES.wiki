@@ -3,21 +3,37 @@
 ```
 CensorReloaded:
   setup:
-    prefix: '&5CENSOR-RELOADED &3> &c'
-    lang: en_US
+    prefix: "&8(&6CENSOR-RELOADED&8) &7> &e"
+    lang: "en_US"
     bstats: true
+  node_check_cmd: [/msg, /pm, /tell, /r, /w]
+  node_website_whitelist:
+    - www.example.com
+    - https://www.example.com
+    - http://www.exmaple.com
   node_module:
-    pmCheck: true
-    ip: true
-    spam: true
-    adw: true
-    bad: true
+    checkPrivateCommands: true
+    checkRepeatedMessages: true
+    checkAdvancedSpam: true
+    checkSwear: true
+    checkIPAddress: true
+    checkWebSites: true
+  click_actions:
+    show_component: "&6PUNISH &7=> &e[command]"
+    swear:
+      punish: "/mute [player] 5m You are more toxic guy, chill !"
+    ip_address:
+      punish: "/ban [player] 3d This server not allowing sending ip address !"
+    websites:
+      punish: "/ban [player] 3d This server not allowing sending websites !"
   filters:
-    capssens: 15
-    adw_rgx:
-   - ^(.* + \W|\d|_|.*|)?(www\.)?[-a-zA-Z0-9@:%._\+~#=]{2,256}\.[a-z]{2,6}\b([-a-zA-Z0-9@:%_\+.~#?&//=]*)+(
-      .*)?$
-    ip_rgx: ^(.* + \W|\d|_|.*)?\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\
-      \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d\_|.*)?$
+    message_percentage_similarity: 80
+    time_between_messages: 5000
+    caps_sensitive: 15
+    websites_rgx:
+      - (http\:\/\/|https\:\/\/)?([a-z0-9\-\s\.\W\s\S\_]*\.)+[a-z0-9\s][a-z0-9\-\s\.]*
+      - ^(.* + \W|\d|_|.*|)?(www\.)?[-a-zA-Z0-9@:%._\+~#=]{2,256}\.[a-z]{2,6}\b([-a-zA-Z0-9@:%_\+.~#?&//=]*)+( .*)?$
+      - ([a-z\_\S]*[\#\.\$\@\!|,|\_|\€]+(\w{2,4}))
+    ip_address_rgx: '^(.* + \W|\d|_|.*)?\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d|\_|.*|)(\#|\.|\,\_\-\ \ \W|\d|\_|.*|)\d{1,3}(\W|\d\_|.*)?$'
 ```
 
