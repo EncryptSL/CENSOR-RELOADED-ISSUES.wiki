@@ -8,7 +8,13 @@ Folders with yaml extension can see in CensoReloadedBukkit and CensorReloadedBun
 Because velocity using toml like a config framework and for this reason is in my plugin for Velocity config.toml
 
 ## How change lang ?
-Change name of lang in lang: "cs_CZ" or another lang included in plugin.
+Replace en_US on de_DE, ja_JP, cs_CZ or another included lang in plugin.
+```
+  setup:
+    prefix: "&8(&6CENSOR-RELOADED&8) &7> &e"
+    lang: "en_US"
+    bstats: true
+```
 
 ## How add another private message commands to check ?
 Add command with / into node_check_cmd: [/msg, /pm, tell, /r, /w, /mycommand]
