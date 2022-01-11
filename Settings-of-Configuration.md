@@ -40,8 +40,8 @@ Replace from true on false and check was disabled.
 
 ## How block capslock or replace caps message to lower case
 
-true = only replace message to lower case
-false = block message and not sended into chat.
+If value set on true, sended message with caps will be replaced on lowercase message.
+If value set on false, sended message with caps will be blocked and not sended into chat.
 
 ```
 CensorReloaded:
