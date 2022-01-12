@@ -1,5 +1,3 @@
-# Step to install
-
 **Extract archive named CensorReloaded-x.x.x - example CensorReloaded-4.3.4**
 
 In this archive are three plugins.
