@@ -13,16 +13,16 @@ Replace en_US on de_DE, ja_JP, cs_CZ or another included lang in plugin.
   setup:
     prefix: "&8(&6CENSOR-RELOADED&8) &7> &e"
     lang: "en_US"
-    bstats: true
+    bStats: true
 ```
 
 ## How add another private message commands to check ?
-Add command with / into node_check_cmd: [/msg, /pm, tell, /r, /w, /mycommand]
+Add command with / into CheckCmd: [/msg, /pm, tell, /r, /w, /mycommand]
 
 ## How bypass our websites ?
-In node_website_whitelist add your websites.
+In WebsiteWhitelist add your websites.
 ```
-  node_website_whitelist:
+  WebsiteWhitelist:
     - www.myawesomewebsite.eu
     - https://www.myawesomewebsite.eu
 ```
@@ -30,7 +30,7 @@ In node_website_whitelist add your websites.
 ## How disable modules of checks ?
 Replace from true on false and check was disabled.
 ```
-  node_module:
+  Modules:
     checkPrivateCommands: false
     checkRepeatedMessages: true
     checkSwear: true
@@ -46,7 +46,7 @@ If value set on false, sended message with caps will be blocked and not sended i
 ```
 CensorReloaded:
   setup:
-    replace_caps_message_to_lower_case: true
+    CapsToLowerCase: true
 ```
 
 # Default recommended settings for config:
